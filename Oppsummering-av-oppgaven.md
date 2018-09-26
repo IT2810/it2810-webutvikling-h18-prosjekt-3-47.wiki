@@ -30,7 +30,7 @@
 * På evalueringsdagen 15/10 skal siste versjon av systemet være tilgjengelig på github repositoriet
 
 ### TESTING!!!
-* Det skal utvikles tester med Jest og Enzyme og prosjektet skal vise god og systematisk testing av React applikasjoner.
+* Det skal utvikles tester med [Jest](https://jestjs.io/) og [Enzyme](https://github.com/airbnb/enzyme) og prosjektet skal vise god og systematisk testing av React applikasjoner.
 
 ### Dokumentasjon
 * Prosjektet dokumenteres med en README.md i git repositoriet.
