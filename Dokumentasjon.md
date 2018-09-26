@@ -7,3 +7,6 @@
 https://github.com/react-native-community/react-native-camera
 
 ## API vi bruker:
+
+## AsyncStorage:
+- https://medium.com/building-with-react-native/what-is-asyncstorage-in-react-native-and-how-you-to-use-it-with-app-state-manager-1x09-b8c636ce5f6e
