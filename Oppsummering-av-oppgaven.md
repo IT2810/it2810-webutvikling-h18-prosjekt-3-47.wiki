@@ -31,7 +31,8 @@
 
 ### TESTING!!!
 * Det skal utvikles tester med [Jest](https://jestjs.io/) og [Enzyme](https://github.com/airbnb/enzyme) og prosjektet skal vise god og systematisk testing av React applikasjoner.
-[Testing React with Jest and Enzyme](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
+
+[Testing React with Jest and Enzyme (Medium.com)](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
 
 ### Dokumentasjon
 * Prosjektet dokumenteres med en README.md i git repositoriet.
