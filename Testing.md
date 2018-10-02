@@ -42,3 +42,6 @@ Tester bare komponenten for seg selv og ikke barna.
 - Snapshot testing: https://jestjs.io/docs/en/snapshot-testing
 - react-test-renderer: https://reactjs.org/docs/test-renderer.html
 - Jest + React native: https://jestjs.io/docs/en/tutorial-react-native
+
+## Tutorial for jest:
+- https://www.youtube.com/watch?v=7r4xVDI2vho
