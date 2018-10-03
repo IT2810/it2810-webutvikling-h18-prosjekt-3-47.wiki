@@ -30,7 +30,7 @@
 * På evalueringsdagen 15/10 skal siste versjon av systemet være tilgjengelig på github repositoriet
 
 ### TESTING!!!
-* Det skal utvikles tester med [Jest](https://jestjs.io/) og [Enzyme](https://github.com/airbnb/enzyme) og prosjektet skal vise god og systematisk testing av React applikasjoner.
+* Det skal utvikles tester med [Jest](https://jestjs.io/) og prosjektet skal vise god og systematisk testing av React applikasjoner.
 
 [Testing React with Jest and Enzyme (Medium.com)](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
 
