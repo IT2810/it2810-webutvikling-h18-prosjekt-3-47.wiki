@@ -13,3 +13,9 @@ https://github.com/react-native-community/react-native-camera
 
 ## Icons:
 - https://expo.github.io/vector-icons/
+
+## MapView:
+- https://www.youtube.com/watch?v=MqLC0kOqrwk
+
+## Geolocation:
+- https://www.youtube.com/watch?v=3gWVROJLwF0
