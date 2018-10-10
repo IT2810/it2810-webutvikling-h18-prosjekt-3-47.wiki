@@ -35,5 +35,6 @@ Bør prøve å gi navn på følgende måte:
 | bug     | Bug fix or experiment                                 |
 | junk    | Throwaway branch created to experiment                |
 | doc     | Custom: Brukt for branches relatert til dokumentasjon |
+| exp     | Custom: Eksperimentering                              |
 
 Denne måten å gi navn på er inspirert av Git-flow, med noen modifikasjoner
